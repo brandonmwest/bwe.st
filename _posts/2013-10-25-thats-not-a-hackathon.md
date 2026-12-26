@@ -5,7 +5,6 @@ description: ""
 category: opinion
 tags: [opinion, community]
 ---
-{% include JB/setup %}
 
 [Salesforce has announced an
 event](http://blogs.developerforce.com/developer-relations/2013/10/salesforce-one-million-dollar-hackathon.html)

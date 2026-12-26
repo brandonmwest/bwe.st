@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<p class="intro">I'm Brandon West. I've spent 15 years helping developers get more out of the tools they use, at SendGrid, AWS and Datadog. Now I'm building with AI and writing down what I learn.</p>
+
+<h2>Writing</h2>
+{% assign shown = 0 %}
+<ul class="posts">
+{% for post in site.posts %}{% assign year = post.date | date: "%Y" | plus: 0 %}{% if year >= site.archive_before %}{% assign shown = shown | plus: 1 %}
+  <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
+{% endif %}{% endfor %}
+</ul>
+{% if shown == 0 %}<p>New posts start in January 2027.</p>{% endif %}
+<p>I also wrote here from 2012 to 2015. Those posts are in <a href="/archive.html">the archive</a>.</p>
+
+<h2>Projects</h2>
+<p>Code I've shipped or helped ship is on <a href="/projects/">the projects page</a>.</p>

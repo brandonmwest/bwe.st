@@ -1,6 +1,30 @@
----
-theme :
-  name : twitter
----
-{% include JB/setup %}
-{% include themes/twitter/default.html %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/atom.xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="name" href="/">Brandon West</a>
+    <nav>
+      <a href="/projects/">Projects</a>
+      <a href="/archive.html">Archive</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer class="site-footer">
+    <a href="https://github.com/brandonmwest">GitHub</a>
+    <a href="https://www.linkedin.com/in/bmwest/">LinkedIn</a>
+    <a href="/atom.xml">Feed</a>
+  </footer>
+</body>
+</html>

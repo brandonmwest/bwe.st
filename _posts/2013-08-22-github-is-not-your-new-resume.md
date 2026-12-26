@@ -5,7 +5,6 @@ description: ""
 category: development
 tags: [development, open source, opinion]
 ---
-{% include JB/setup %}
 
 “A developer’s resume has been replaced by a GitHub account.” You’ve heard someone say this. I’ve probably said it at some point myself without really thinking about what it meant. But it’s bullshit.
 

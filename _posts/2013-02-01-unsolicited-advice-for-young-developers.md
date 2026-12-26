@@ -5,7 +5,6 @@ description: ""
 category: opinion
 tags: [development, work, opinion]
 ---
-{% include JB/setup %}
 
 I had some great mentors when I was a young developer, but there are still a few things that I wish I had known when I was starting out. Of course this is purely my opinion; if you disagree, I'd love to hear your perspective.
 

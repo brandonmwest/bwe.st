@@ -1,5 +1,10 @@
 ---
 layout: default
 ---
-{% include JB/setup %}
-{% include themes/twitter/post.html %}
+{% assign year = page.date | date: "%Y" | plus: 0 %}
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  {% if year < site.archive_before %}<p class="old">From the archive. I wrote this in {{ year }} and have left it as it was, so some links may be broken.</p>{% endif %}
+  {{ content }}
+</article>

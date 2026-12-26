@@ -4,9 +4,8 @@ title: "Building a RESTish API, Part One"
 category: api
 tags: [api, development]
 ---
-{% include JB/setup %}
 
-About a month ago, I had a great discussion for the [Voices of the Elephpant podcast](/API/2012/06/27/voices-of-the-elephpant-podcast/) with a [group of developers](http://twitter.com/#!/brandonmwest/elephpant-podcast/members) that know a TON about APIs. Being the only person in the group that had never created or worked on an open API made me pause and wonder why I had never given it a shot, so I've decided to give it a shot. I've spent a lot of years as a consumer of APIs, but as a developer I wanted to take a peek under the hood and understand more about what was going on from the provider's perspective. I'll be using this blog in an attempt to organize my thoughts, share my approach, and document what I learn.
+About a month ago, I had a great discussion for the [Voices of the Elephpant podcast](/api/2012/06/27/voices-of-the-elephpant-podcast.html) with a [group of developers](http://twitter.com/#!/brandonmwest/elephpant-podcast/members) that know a TON about APIs. Being the only person in the group that had never created or worked on an open API made me pause and wonder why I had never given it a shot, so I've decided to give it a shot. I've spent a lot of years as a consumer of APIs, but as a developer I wanted to take a peek under the hood and understand more about what was going on from the provider's perspective. I'll be using this blog in an attempt to organize my thoughts, share my approach, and document what I learn.
 
 ## Starting Criteria
 

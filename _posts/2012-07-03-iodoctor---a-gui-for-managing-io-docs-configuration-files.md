@@ -1,10 +1,10 @@
 ---
 layout: post
 title: "iodoctor: A GUI for Managing I/O Docs Configuration Files"
+permalink: /api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files.html
 category: api
 tags: [api, open source, development, iodocs]
 ---
-{% include JB/setup %}
 
 ## The Important Stuff
 

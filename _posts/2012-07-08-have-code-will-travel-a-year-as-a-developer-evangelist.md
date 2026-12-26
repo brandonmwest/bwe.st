@@ -4,7 +4,6 @@ title: "Have Code, Will Travel: A Year as a Developer Evangelist"
 category: "evangelism"
 tags: [evangelism, travel]
 ---
-{% include JB/setup %}
 
 ## Where I Was and How I Got Here
 

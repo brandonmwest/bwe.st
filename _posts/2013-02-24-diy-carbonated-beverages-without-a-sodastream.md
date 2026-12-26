@@ -5,10 +5,9 @@ description: ""
 category: DIY 
 tags: [DIY, opinion, hobby]
 ---
-{% include JB/setup %}
 
 <iframe width="640" height="480"
-src="http://www.youtube.com/embed/9c7lVunoooI" frameborder="0"
+src="https://www.youtube.com/embed/9c7lVunoooI" frameborder="0"
 allowfullscreen="allowfullscreen"> </iframe>
 
 Sparkling water is one of my favorite drinks; it's refreshing, it makes

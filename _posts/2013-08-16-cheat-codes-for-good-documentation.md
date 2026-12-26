@@ -5,7 +5,6 @@ description: ""
 category: Documentation 
 tags: [docs, opinion, development]
 ---
-{% include JB/setup %}
 <div style="float:left;margin:0 10px 10px 0" markdown="1">
 ![Still my favorite Programming Manual](/assets/images/image00.gif)
 </div>

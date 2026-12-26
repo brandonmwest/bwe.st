@@ -5,7 +5,6 @@ description: ""
 category: opinion
 tags: [development, work, opinion]
 ---
-{% include JB/setup %}
 
 In early 2002, I started taking guitar lessons from [Chris Broderick](http://en.wikipedia.org/wiki/Chris_Broderick). To say that he's a good guitar player would be a massive understatement. Guitar, like many skills, has a steep learning curve. In my opinion, it takes 3 years of consistent practice just to be a bad guitar player. I had started playing guitar a couple years before, so I wasn't any good. Like most things with a steep learning curve, I decided it was best to have somebody to learn from.
 
