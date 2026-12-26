@@ -1,0 +1,7 @@
+---
+title: SendGrid posts
+---
+<p>All {{ site.data.elsewhere.sendgrid | size }} posts I wrote for the SendGrid blog from 2011 to 2017. The links go to copies in the Internet Archive. A shorter selection is in <a href="/archive.html">the archive</a>.</p>
+<ul class="posts">
+{% for post in site.data.elsewhere.sendgrid %}  <li><time datetime="{{ post.date }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
+{% endfor %}</ul>

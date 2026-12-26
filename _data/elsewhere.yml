@@ -43,12 +43,14 @@ sendgrid:
   url: https://web.archive.org/web/20170402045105/https://sendgrid.com/blog/happy-hacktoberfest/
   date: 2016-10-10
 - title: "How Email Authentication Works"
+  featured: true
   url: https://web.archive.org/web/20170108141210/https://sendgrid.com/blog/email-authentication-explained/
   date: 2016-10-03
 - title: "SendGrid Partners with FullContact and the Denver Broncos to Tackle STEM"
   url: https://web.archive.org/web/20170108151851/https://sendgrid.com/blog/broncos-hackathon-for-stem/
   date: 2016-09-29
 - title: "5 Things I Learned from 5 Years of Stack Overflow"
+  featured: true
   url: https://web.archive.org/web/20170312063550/https://sendgrid.com/blog/5-things-i-learned-from-5-years-of-stack-overflow/
   date: 2016-09-02
 - title: "How to Migrate From SparkPost to SendGrid"
@@ -67,30 +69,38 @@ sendgrid:
   url: https://web.archive.org/web/20170303013043/https://sendgrid.com/blog/how-to-migrate-from-mandrill-to-sendgrid/
   date: 2016-02-25
 - title: "How to Open Source Your Code in 11 Steps"
+  featured: true
   url: https://web.archive.org/web/20160116035817/https://sendgrid.com/blog/how-to-open-source-your-code-in-11-steps/
   date: 2015-04-07
 - title: "Simple Webhook Testing Using Sinatra and ngrok"
   url: https://web.archive.org/web/20151022114657/https://sendgrid.com/blog/simple-webhook-testing-using-sinatra-ngrok/
   date: 2015-02-13
 - title: "Docs Antipatterns (Part 2)"
+  featured: true
   url: https://web.archive.org/web/20160315074520/https://sendgrid.com/blog/docs-antipatterns-part-2/
   date: 2014-10-31
 - title: "The 4 S's of a Good API Demo"
+  featured: true
   url: https://web.archive.org/web/20150923033519/https://sendgrid.com/blog/4-ss-good-api-demo/
   date: 2014-10-17
 - title: "Open Source Documentation: One Year Later"
+  featured: true
   url: https://web.archive.org/web/20170131215605/https://sendgrid.com/blog/open-source-documentation-one-year-later/
   date: 2014-09-16
 - title: "The 3 C's of Developer Relations"
+  featured: true
   url: https://web.archive.org/web/20151005065300/https://sendgrid.com/blog/3-cs-developer-relations/
   date: 2014-06-16
 - title: "4 Common Antipatterns to Avoid in Your Documentation"
+  featured: true
   url: https://web.archive.org/web/20150504085015/https://sendgrid.com/blog/4-common-antipatterns-avoid-documentation/
   date: 2014-04-28
 - title: "Technical Debt is Not a Bad Thing"
+  featured: true
   url: https://web.archive.org/web/20150504175328/https://sendgrid.com/blog/technical-debt-bad-thing/
   date: 2014-02-11
 - title: "How I Evaluate A Developer Evangelist Candidate"
+  featured: true
   url: https://web.archive.org/web/20151030210057/https://sendgrid.com/blog/how-i-evaluate-a-developer-evangelist-candidate/
   date: 2014-01-01
 - title: "Why Mind Maps are Awesomesauce"
@@ -100,6 +110,7 @@ sendgrid:
   url: https://web.archive.org/web/20140809101134/https://sendgrid.com/blog/dirty-socks-technical-debt/
   date: 2013-10-15
 - title: "Why We Open Sourced Our Documentation"
+  featured: true
   url: https://web.archive.org/web/20170131221342/https://sendgrid.com/blog/open-source-documentation/
   date: 2013-09-12
 - title: "Creating Sustainable Documentation with Jekyll"
@@ -109,6 +120,7 @@ sendgrid:
   url: https://web.archive.org/web/20150912102256/https://sendgrid.com/blog/building-a-conceptual-framework-how-to-design-programs/
   date: 2013-08-06
 - title: "Cheat Codes for Good Documentation"
+  featured: true
   url: https://web.archive.org/web/20160310095454/https://sendgrid.com/blog/cheat-codes-for-good-documentation/
   date: 2013-07-25
 - title: "Two Years: A Long Time as an Evangelist"

@@ -16,7 +16,7 @@ redirect_from: [/tags.html, /categories.html, /pages.html]
 {% endfor %}</ul>
 
 <h2>SendGrid blog</h2>
-<p>Posts I wrote while at SendGrid. The originals have moved or lost their byline, so these link to copies in the Internet Archive.</p>
+<p>I wrote {{ site.data.elsewhere.sendgrid | size }} posts while at SendGrid. Here is a selection, and you can also see <a href="/sendgrid.html">the full list</a>. The originals have moved or lost their byline, so the links go to copies in the Internet Archive.</p>
 <ul class="posts">
-{% for post in site.data.elsewhere.sendgrid %}  <li><time datetime="{{ post.date }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
+{% assign picks = site.data.elsewhere.sendgrid | where: "featured", true %}{% for post in picks %}  <li><time datetime="{{ post.date }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
 {% endfor %}</ul>
