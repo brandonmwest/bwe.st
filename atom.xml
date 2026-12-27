@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Brandon West</title>
+  <link href="https://bwe.st/atom.xml" rel="self"/>
+  <link href="https://bwe.st/"/>
+  <updated>2026-12-27T20:14:25+00:00</updated>
+  <id>https://bwe.st/</id>
+  <author><name>Brandon West</name></author>
+  
+  <entry>
+    <title>Battledecks (Powerpoint Karaoke) Slide Generator</title>
+    <link href="https://bwe.st/development/2015/03/05/new-post.html"/>
+    <updated>2015-03-05T00:00:00+00:00</updated>
+    <id>https://bwe.st/development/2015/03/05/new-post</id>
+    <content type="html">&lt;p&gt;Last weekend I wrote a simple client-side app that generates random Powerpoint
+Karaoke slides. Check out the &lt;a href=&quot;/battledecks&quot;&gt;Battledecks Slide Generator&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;I plan to open source this and turn it into a twitter bot soon, with
+proper attribution to all the people whose code helped me.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>The Salesforce $1 Million Hackathon is a Farce</title>
+    <link href="https://bwe.st/opinion/2013/10/25/thats-not-a-hackathon.html"/>
+    <updated>2013-10-25T00:00:00+00:00</updated>
+    <id>https://bwe.st/opinion/2013/10/25/thats-not-a-hackathon</id>
+    <content type="html">&lt;p&gt;&lt;a href=&quot;http://blogs.developerforce.com/developer-relations/2013/10/salesforce-one-million-dollar-hackathon.html&quot;&gt;Salesforce has announced an
+event&lt;/a&gt;
+that they are positioning as a hackathon with a million dollar top
+prize. That sounds pretty cool, right? Show up with your laptop and your
+team and an idea,  see who can make the best mobile app in a limited period of time, and try to
+win a million dollars!&lt;/p&gt;
+
+&lt;p&gt;But the rules allow any projects to be demoed as long as they have not been
+previously launched. In fact, they encourage working on something ahead
+of time.&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;“$1 million is going to bring out the best of the best. So don’t wait until Dreamforce, you’re going to want to get started now.”&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;That’s a demo day, not a hackathon. And you, the real hackers, aren’t
+going to win, because you’re not competing with other scrappy developers who are staying up all night scrambling to get
+their app working. You’re competing with funded startups and established businesses who can pour thousands of
+dollars and countless work hours into projects and then launch them at the event. And they will, because the amount of publicity that comes from winning the million dollar prize will undoubtedly be large.&lt;/p&gt;
+
+&lt;p&gt;This isn’t a hackathon. It’s a dog and pony show crafted purely for
+marketing and hype, and it hijacks the concept of
+a hackathon to achieve those goals. And that really sucks. It cheapens
+the idea of hackathons in general. To me, real hackathons are not about the prizes, although it’s fun to have something to show for your efforts. Hackathons are about the challenge, the learning, meeting new people, and being bold enough to demo your half-baked idea to a room of really smart people. They are an opportunity to push your limits and feel good about yourself.&lt;/p&gt;
+
+&lt;p&gt;If you disagree, that’s fine. Good luck at the Salesforce demo day and
+the TC Disrupt demo day events. I’ll see you at the genuine hackathons,
+with my fellow hackers.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Update&lt;/strong&gt;: &lt;a href=&quot;http://res.cloudinary.com/hy4kyit2a/image/upload/Final%201M%20Hackathon%202013%20Rules%20%282%29.pdf&quot;&gt;The rules&lt;/a&gt; do state “The application you or your team submits must:… have been developed solely as part of this Hackathon.” But according to Salesforce “the hackathon challenge begins today.”&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>GitHub is Not Your New Resume</title>
+    <link href="https://bwe.st/development/2013/08/22/github-is-not-your-new-resume.html"/>
+    <updated>2013-08-22T00:00:00+00:00</updated>
+    <id>https://bwe.st/development/2013/08/22/github-is-not-your-new-resume</id>
+    <content type="html">&lt;p&gt;“A developer’s resume has been replaced by a GitHub account.” You’ve heard someone say this. I’ve probably said it at some point myself without really thinking about what it meant. But it’s bullshit.&lt;/p&gt;
+
+&lt;p&gt;A resume and a GitHub account provide different kinds of quantitative data. Replacing one with the other means you’re throwing out good information. They complement each other and work best together, like hot fudge and ice cream. I guess you could eat hot fudge without ice cream, but why would you? Other sources of information on the internet can provide much more qualitative information about people, and these sources should inform one’s opinion more than GitHub does.&lt;/p&gt;
+
+&lt;h2 id=&quot;quantitative-data-is-good&quot;&gt;Quantitative Data is Good&lt;/h2&gt;
+
+&lt;p&gt;GitHub repos show a few quantitative things about a developer. You can look at a GitHub profile and answer: does this person write publicly available code? in what languages do they write that code? do they follow idiomatic principles of that language? do they write unit tests? and other similar kinds of information. That’s good data, but consider how much weight to place on a person’s public code.&lt;/p&gt;
+
+&lt;h2 id=&quot;github-doesnt-tell-the-whole-story&quot;&gt;GitHub Doesn’t Tell the Whole Story&lt;/h2&gt;
+
+&lt;p&gt;Git is relatively new, and GitHub is newer. If a person has written code for only a few years and uses open source software, then a GitHub account might indeed have a significant portion of the work that person has done. For people writing code for a longer period of time, there’s a slim chance any work done prior to ~2009 appears on GitHub. Others may have worked on projects under NDA. It’s easy to think of GitHub as a portfolio, but it may not be a representative sample.&lt;/p&gt;
+
+&lt;p&gt;And if you look for entry-level developers, consider new programmers. As a new programmer, I wrote shitty code. That’s probably an understatement; shitty code and its consequences were the crucible that forged my career. I’m glad I didn’t have to put my early code on the internet for all to see and I wouldn’t judge a beginning developer for feeling the same way. Unfortunately the internet has a fair amount of mean-hearted people waiting to tell you your code is the worst fucking code they’ve ever seen. If you’re judging only public code, you might unnecessarily eliminate some candidates.&lt;/p&gt;
+
+&lt;p&gt;GitHub lets you check quantitative things in some circumstances. Resumes contain mostly quantitative data as well, providing facts (hopefully) about someone’s career history and perhaps some numbers showing increases in efficiency or bottom-line goals. This quantitative information is sort of like reading the print on a pint of ice cream to make sure you’re not allergic to any ingredients and that the ice cream isn’t expired.&lt;/p&gt;
+
+&lt;h2 id=&quot;qualitative-data-is-better&quot;&gt;Qualitative Data is Better&lt;/h2&gt;
+
+&lt;p&gt;But the search for developers focuses much more on the qualitative; nobody cares about the ingredients list if the ice cream isn’t delicious. GitHub repos and resumes typically don’t show how someone solves problems. They can show you the evolution of a solution and that can provide some insight, but git history can only show you the solution and not the stuff that happened between “I need to solve this problem” and “I think this solution meets my criteria.”  For someone very active on GitHub discussions around pull requests and issues can contain a good amount of qualitative data, but for most working developers these conversations don’t happen in public.&lt;/p&gt;
+
+&lt;p&gt;And code on GitHub gives no insight into how someone might fit into a company culture. As more and more companies &lt;a href=&quot;http://www.feld.com/wp/archives/2012/12/hire-for-cultural-fit-over-competence.html&quot;&gt;hire for cultural fit over competence&lt;/a&gt; the quality of someone’s public code on GitHub might matter less than how well he or she will work with your team.&lt;/p&gt;
+
+&lt;p&gt;The best way to figure out how someone’s mind works short of in-person
+interviews or trial contracts is to read their writing or watch them
+present complex concepts. A person’s body of work across their portfolio
+of live projects, personal blog, recommendations from other developers,
+stackoverflow, and blogs to which he or she has contributed will give
+you a lot more qualitative information than a resume or GitHub, and
+that’s vital context for the rest of the data you have about a person.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Cheat Codes for Good Documentation</title>
+    <link href="https://bwe.st/documentation/2013/08/16/cheat-codes-for-good-documentation.html"/>
+    <updated>2013-08-16T00:00:00+00:00</updated>
+    <id>https://bwe.st/documentation/2013/08/16/cheat-codes-for-good-documentation</id>
+    <content type="html">&lt;div style=&quot;float:left;margin:0 10px 10px 0&quot;&gt;
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image00.gif&quot; alt=&quot;Still my favorite Programming Manual&quot; /&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;p&gt;&lt;small&gt;&lt;a href=&quot;http://blog.sendgrid.com/cheat-codes-for-good-documentation/&quot;&gt;Originally posted July 25, 2013&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+
+&lt;p&gt;Everybody, especially developers, loves working on documentation. They understand the importance of docs and its impact on customer adoption and customer experience, and they always consider docs when planning and releasing code. Wait, why are you laughing?&lt;/p&gt;
+
+&lt;p&gt;Many companies have some kind of trouble with documentation. Lots of common problems make docs difficult to wrangle; information gets out of date or lacks completeness, the content is poorly organized or inconsistent, readers can’t find what they’re looking for, and code samples might be broken. If you walk through most engineering departments and ask for volunteers to help update docs, you’ll be met with silence if not outright derision.&lt;/p&gt;
+
+&lt;p&gt;The truth is that there are no cheat codes for creating a culture that values documentation or for creating quality content, but I’d like to share some practical things I’ve learned while trying to do just that at SendGrid, and hopefully give you a few extra lives (or at least some extra quarters) for your game.&lt;/p&gt;
+
+&lt;h1 id=&quot;why-docs-matter&quot;&gt;Why Docs Matter&lt;/h1&gt;
+
+&lt;p&gt;&lt;a href=&quot;http://blog.programmableweb.com/2013/01/07/api-consumers-want-reliability-documentation-and-community/&quot;&gt;Programmable Web’s API survey&lt;/a&gt; finds that “complete and accurate documentation” rates as the most important factor for people that consume APIs. It’s rated even higher than uptime and reliability. Think about that for a moment; how many people are on the ops team responsible for uptime and responsiveness? How many people are part of the customer service team making sure customers have a quick turnaround? And how many people are working on your customer-facing docs, which is as important if not more?&lt;/p&gt;
+
+&lt;p&gt;Looking internally, poor documentation will cause all kinds of problems as a codebase and customer base grows. Even if you manage to get customers in spite of bad docs, they’ll be calling, chatting, and emailing tech support regularly to supplement (or, for some customers, replace) the documentation. &lt;a href=&quot;http://kev.inburke.com/&quot;&gt;Kevin Burke&lt;/a&gt; from Twilio sums it up nicely in a blog post titled &lt;a href=&quot;http://www.twilio.com/engineering/2012/01/18/dont-skimp-on-documentation&quot;&gt;Don’t Skimp on Documentation&lt;/a&gt;: “Just like quick-and-dirty coding decisions can lead to technical debt, poor documentation can lead to operational debt.” Early on in a company, crossover between your engineers and your support team means bad docs can slow down shipping code. And with good documentation, new hires have a reliable source of information to help them understand the product on which they’ll be working.&lt;/p&gt;
+
+&lt;p&gt;Docs are, in a way, your marketing materials for developers. I don’t mean you should fill your docs with marketing speak or choose phrases based on SEO goals; rather, I mean that if your docs are good, you’ll earn the trust and respect of your target audience. If your docs are bad, it doesn’t give the impression that your service is reliable and well-architected.&lt;/p&gt;
+
+&lt;h1 id=&quot;what-makes-good-documentation&quot;&gt;What Makes Good Documentation?&lt;/h1&gt;
+
+&lt;p&gt;If there’s one thing that I can state objectively, it’s that you can’t please everyone. No matter what criteria you define or how perfectly structured you think the document you’re working on might be, somebody will be able to find something they don’t like about it.&lt;/p&gt;
+
+&lt;p&gt;Everything else is subjective and at some point involves opinion and anecdotal experience. I know the SendGrid documentation can be improved; I think you’d have trouble finding a harsher critic of our documentation than myself. That said, I think we are accomplishing our goals and moving in the right direction. The following observations are things I have learned while figuring out that direction and how to turn the sails that way.&lt;/p&gt;
+
+&lt;h1 id=&quot;docs-goals&quot;&gt;Docs Goals&lt;/h1&gt;
+
+&lt;p&gt;The following goals are broad, but they provide a quick measuring stick for determining what should and should not be in the documentation. If the content you’re working on doesn’t accomplish at least one and preferably more than one of these goals, step back and give it some more thought.&lt;/p&gt;
+
+&lt;div style=&quot;margin:0 auto&quot;&gt;
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image02.png&quot; alt=&quot;It Is Dangerous to Go Alone&quot; /&gt;&amp;lt;/div&amp;gt;&lt;/p&gt;
+  &lt;h2 id=&quot;make-the-user-a-hero&quot;&gt;Make the User a Hero&lt;/h2&gt;
+
+  &lt;p&gt;Give the user the weapons they need to do the thing they need to do, quickly. Your docs should empower readers to understand and implement your platform so they can slay whatever code daemons they might be fighting.&lt;/p&gt;
+
+  &lt;h2 id=&quot;let-customers-self-serve&quot;&gt;Let Customers Self-serve&lt;/h2&gt;
+
+  &lt;p&gt;Developers are people who need to get things done. They don’t want to call or email or use live chat to figure out how to do something if they can avoid it, because it slows things down. Good documentation is the light source that allows developers to venture into the unknown without fearing grues.&lt;/p&gt;
+
+  &lt;h2 id=&quot;reduce-support-overhead&quot;&gt;Reduce Support Overhead&lt;/h2&gt;
+
+  &lt;p&gt;Just as devs don’t want to call or email or use live chat, reducing the number of support tickets and calls means less overhead for a business as well. Be there for your customers when they need you, but enable them to need you less.&lt;/p&gt;
+
+  &lt;h1 id=&quot;categories-of-documentation&quot;&gt;Categories of Documentation&lt;/h1&gt;
+
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image09.png&quot; alt=&quot;Types of Koopas&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;To accomplish these goals, we need to provide a variety of types of documentation. I’ve ended up boiling everything down to four categories.&lt;/p&gt;
+
+  &lt;h2 id=&quot;descriptive&quot;&gt;Descriptive&lt;/h2&gt;
+
+  &lt;p&gt;Probably the most traditional marketing piece of docs. These describe the problems you solve, how you solve them, and what benefits the customer will see by implementing your solution.&lt;/p&gt;
+
+  &lt;h2 id=&quot;technical-reference--code&quot;&gt;Technical Reference &amp;amp; Code&lt;/h2&gt;
+
+  &lt;p&gt;The nitty gritty details of how things work, including a description of all the API endpoints, methods, and parameters, along with example calls and responses. Also includes example code.&lt;/p&gt;
+
+  &lt;h2 id=&quot;tutorials&quot;&gt;Tutorials&lt;/h2&gt;
+
+  &lt;p&gt;Designed to take a user from square one to a working system that accomplishes a defined use-case.&lt;/p&gt;
+
+  &lt;h2 id=&quot;interactive&quot;&gt;Interactive&lt;/h2&gt;
+
+  &lt;p&gt;Systems like &lt;a href=&quot;https://github.com/mashery/iodocs&quot;&gt;Mashery I/O Docs&lt;/a&gt;, &lt;a href=&quot;https://developers.helloreverb.com/swagger/&quot;&gt;Swagger&lt;/a&gt;, etc that let you test API calls or write code directly in the browser. Lets people try out the system without needing to write code (or needing to be able to write code).&lt;/p&gt;
+
+  &lt;h1 id=&quot;a-lot-of-documentation-is-an-engineering-problem&quot;&gt;A Lot of Documentation is an Engineering Problem&lt;/h1&gt;
+
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image05.png&quot; alt=&quot;Pipedream&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;Let’s look at those categories again. The “descriptive” category should mostly be covered by the marketing team. It doesn’t really need to be technical, but should guide people to more technical sections of the documentation that might be relevant to their demographic. Reference and code requires engineering resources, either to pass technical details to a writer or to actually write code samples. Tutorials require engineers to design and build the solutions. And interactive systems require engineering resources for implementation (and possibly maintenance).&lt;/p&gt;
+
+  &lt;p&gt;3 out of the 4 categories require development resources, and we’ve found that to be true in practice and not just theory: the SendGrid docs site right now has around 230 HTML pages, but there are more than 2,100 code blocks. Coders wrote those code blocks, not tech writers. If your content will be consumed by developers, you will have developers involved with creating docs from a content standpoint. And of course if you want to customize the platform that your docs site is built on, you’ll need a developer.&lt;/p&gt;
+
+  &lt;p&gt;The good news is that because a lot of good documentation is engineering, there are lots of software development principles that can be applied, and keeping those things in mind will make developers reading those docs feel at home. At the same time, it will make your documentation codebase easier to maintain.&lt;/p&gt;
+
+  &lt;h1 id=&quot;documentation-as-software&quot;&gt;Documentation as Software&lt;/h1&gt;
+
+  &lt;h2 id=&quot;structure-and-consistency&quot;&gt;Structure and Consistency&lt;/h2&gt;
+
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image03-300x300.png&quot; alt=&quot;Donkey Kong&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;Conventions are a requirement for all engineering projects. Things like file locations, naming conventions, camelCase vs. snake_case, tabs vs. spaces for indenting and so on all have to be agreed upon to keep everyone sane and give everyone an idea of what to expect. For the same reasons, your documentation should have a clearly defined structure, and formatting conventions should be consistent between pages. Sections that have child content should be easily identifiable. Descriptions of parameters should look the same from page to page. Code samples should be well-formatted and easy to read.&lt;/p&gt;
+
+  &lt;p&gt;Having a clear organizational structure and keeping a consistent feel across pages is the basis for a good documentation experience and helps the reader find the specific information he or she needs quickly. The structure of the content informs its context as much as the words do.&lt;/p&gt;
+
+  &lt;h2 id=&quot;docs-are-mutable&quot;&gt;Docs are Mutable&lt;/h2&gt;
+
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image08.png&quot; alt=&quot;TMNT&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;Your documentation is dynamic and by necessity evolves just as much as your platform’s codebase and data models, and that has some implications for your architecture. The most important consideration is version control. Being able to branch, tag, and rollback will make life a lot easier.&lt;/p&gt;
+
+  &lt;p&gt;You’ll need to build smart constraints into the system. For SendGrid, the goal was to have a static site, which led us to choose &lt;a href=&quot;http://jekyllrb.com&quot;&gt;Jekyll&lt;/a&gt; as our platform (that’s a blog post for another time) and that in itself provided constraints for us to build within. Things like automated link checks and validity tests for markup can help keep things under control as a project grows.&lt;/p&gt;
+
+  &lt;p&gt;The game can change as things evolve. A single-page docs site that works well for a couple endpoints might become unwieldy when you have twenty of them. Consider what your docs might look like in two years and use that to inform your design decisions.&lt;/p&gt;
+
+  &lt;h2 id=&quot;dont-repeat-yourself&quot;&gt;Don’t Repeat Yourself&lt;/h2&gt;
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image04.png&quot; alt=&quot;Stupid toadstool&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;Every coder knows this one. If you have to change something, you don’t want to be searching through the docs to find other instances of that thing to change. Repetition also makes your search results less meaningful, and having the same information in multiple places can distract your audience. Use hyperlinks instead.&lt;/p&gt;
+
+  &lt;h2 id=&quot;keep-things-loosely-coupled&quot;&gt;Keep Things Loosely Coupled&lt;/h2&gt;
+
+  &lt;p&gt;Only document the things that you can control, or at least the things where you can tap into the change flow. Inaccurate information is worse than no information because it creates false hope and then disappointment. You shouldn’t try to document third party systems, but should instead provide links to that party’s own documentation when possible. Also try to avoid screenshots and documenting your web interface. If your UI requires documentation, you should probably simplify it (easy for me to say) and in cases where you can’t simplify it, build guidance into the UX. Your web interface will change a lot, and updating all those screenshots isn’t fun. (But if you have to, you could probably automate it….)&lt;/p&gt;
+
+  &lt;h2 id=&quot;tighten-the-feedback-loop&quot;&gt;Tighten the Feedback Loop&lt;/h2&gt;
+
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image07.png&quot; alt=&quot;RC Pro-Am&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;Treat your docs as an access point for your community and make sure you provide channels for them to submit feedback and suggest improvements. Speak with your support team regularly to assess what is working and what might need shoring up based on the types of questions customer are asking. Good engineers know that iteration is a big part of a successful product, and a big part of successful iteration is a working feedback loop.&lt;/p&gt;
+
+  &lt;h2 id=&quot;boss-fight&quot;&gt;Boss Fight&lt;/h2&gt;
+
+  &lt;p&gt;&lt;img src=&quot;/assets/images/image01.png&quot; alt=&quot;Mother Brain&quot; /&gt;&lt;/p&gt;
+
+  &lt;p&gt;Let’s recap. The goals of docs are: Make the User a Hero, Allow Customers to Self-Serve, and Reduce Support Overhead.&lt;/p&gt;
+
+  &lt;p&gt;The categories of docs that accomplish these goals are: Descriptive, Technical Reference &amp;amp; Example Code, Tutorials, Interactive Docs&lt;/p&gt;
+
+  &lt;p&gt;Documentation relies on developers because a lot of documentation is code, and the platform that supports the documentation is code.&lt;/p&gt;
+
+  &lt;p&gt;Treating documentation as software can help make it easier to maintain and easier to read. Make sure your docs architecture addresses these needs: Clear Structure, Consistent Interface, Version Control, Smart Constraints&lt;/p&gt;
+
+  &lt;p&gt;For your content, make sure that things you can’t control are loosely coupled and that you don’t repeat yourself.&lt;/p&gt;
+
+  &lt;p&gt;You’ve leveled up. Go out and test your might!&lt;/p&gt;
+
+  &lt;audio src=&quot;/assets/levelup.ogg&quot; type=&quot;audio/ogg&quot; controls=&quot;controls&quot;&gt;&lt;/audio&gt;
+
+&lt;/div&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>DIY Carbonated Beverages Without a Sodastream</title>
+    <link href="https://bwe.st/diy/2013/02/24/diy-carbonated-beverages-without-a-sodastream.html"/>
+    <updated>2013-02-24T00:00:00+00:00</updated>
+    <id>https://bwe.st/diy/2013/02/24/diy-carbonated-beverages-without-a-sodastream</id>
+    <content type="html">&lt;iframe width=&quot;640&quot; height=&quot;480&quot; src=&quot;https://www.youtube.com/embed/9c7lVunoooI&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot;&gt; &lt;/iframe&gt;
+
+&lt;p&gt;Sparkling water is one of my favorite drinks; it’s refreshing, it makes
+you burp, and it can be used for cocktails and cooking. I looked into
+getting a Sodastream system but I really don’t like the business model.
+It’s basically the disposable razor blade model where the upfront cost
+is low but the lifetime cost is high, and the profit is made on the
+refills.&lt;/p&gt;
+
+&lt;p&gt;I knew about the
+&lt;a href=&quot;http://www.amazon.com/LiquidBread-The-Carbonater/dp/B0064OKADS/ref=sr_1_1?ie=UTF8&amp;amp;qid=1361747126&amp;amp;sr=8-1&amp;amp;keywords=carbonator&quot;&gt;Carbonater&lt;/a&gt;
+bottle cap from my dad’s homebrewing setup. He uses it to keep beer that
+has been kegged and force-carbonated fresh for transport after it’s
+poured. Using this cap with a CO2 tank,
+a regulator, and a gas line with a ball-lock valve, you can make your
+own carbonated beverages for much cheaper than with a sodastream. The
+upfront cost is a little higher, but you can also use this setup with a
+couple other parts for a
+kegerator.&lt;/p&gt;
+
+</content>
+  </entry>
+  
+  <entry>
+    <title>Unsolicited Advice for Young Developers</title>
+    <link href="https://bwe.st/opinion/2013/02/01/unsolicited-advice-for-young-developers.html"/>
+    <updated>2013-02-01T00:00:00+00:00</updated>
+    <id>https://bwe.st/opinion/2013/02/01/unsolicited-advice-for-young-developers</id>
+    <content type="html">&lt;p&gt;I had some great mentors when I was a young developer, but there are still a few things that I wish I had known when I was starting out. Of course this is purely my opinion; if you disagree, I’d love to hear your perspective.&lt;/p&gt;
+
+&lt;p&gt;##Work Where You Can Fail&lt;/p&gt;
+
+&lt;p&gt;This is the single most important thing you can do as a developer (and for a lot of other roles, too). Your job as a developer requires you to learn new skills and apply them to software. If it doesn’t, then stop reading right now and go look for a new job. If you are going to be applying new and possibly untested things that you think might help improve your work, then it is vital that you can try those things out in an environment where failure is okay.&lt;/p&gt;
+
+&lt;p&gt;A big part of whether failure is okay is cultural. If the culture where you work is risk-averse and employees are punished for making mistakes, get out. You will make mistakes. That’s how you learn and improve. If you can’t make mistakes, your growth as a developer will be stunted. If your managers are doing their job correctly and hiring people smarter than themselves, they should trust those people to take their tasks and run with them.&lt;/p&gt;
+
+&lt;p&gt;Operationally, things should be structured in a way that provides access to sandboxes to play in. If you are editing code that is in production (yes, this still happens at lots of companies), then experimentation and failure are not okay because they directly impact your business or your client. Assuming that you are already using version control, your organization will also ideally recommend or require unit and integration testing and will use Continuous Integration to build projects and execute those tests. These tools will bolster your confidence and encourage you to try new things, because they ultimately mitigate the risk of changing things. And if you do manage to sneak a bug into production in spite of these tools, you’ve identified a weakness in the process that can then be addressed; encouraging failure makes your software better in a direct way.&lt;/p&gt;
+
+&lt;p&gt;##Product, Not Consulting&lt;/p&gt;
+
+&lt;p&gt;You can learn a lot from consulting, including some product skills, but there are a few reasons why I would encourage developers to take jobs working with product rather than doing client or spec work, which is what you’d do at a consulting shop.&lt;/p&gt;
+
+&lt;p&gt;Consulting doesn’t scale horizontally. If a consultancy wants to make more money, they either need to increase the productivity of their employees to bill more hours or add more employees. Compared to a product-focused startup, where the business is working towards some kind of exit, consultancies are a bit like a hamster wheel; is there a goal you are progressing toward that doesn’t end with the project you’re currently on? Which company do you think offers the most growth opportunities, company A with $10m/year in revenue from consulting and 50 employees, or company B with $10m/year in revenue from product and 15 employees? In which company will be it easier to have your input heard? And in the unlikely case that company A even gives employees stock, which one would you rather have equity in? Actual equity beats sweat equity every time.&lt;/p&gt;
+
+&lt;p&gt;If you’re going to do client work, then you’re better off as a freelancer as soon as your resume allows. Take a look at what your hourly wage is and compare that to the rate at which the business is billing your hours to customers. The best way to get more of that pie is to be the guy billing those hours, whether you are working them or not. And when a client turns out to be awful, you can fire them.&lt;/p&gt;
+
+&lt;p&gt;Consulting work won’t teach you nearly as much about what makes a product successful. To a consultant, the measure of success is whether the project was delivered on time and within budget, and then it’s handed off to the client. If you’re working on a product, you can’t just hand it off to someone when it is done; you need to help it grow, market it, sell it, figure out how it can be better, and iterate. Those are great things to learn or to watch happen even if you are not directly involved in them. They make you more than a developer, and to maximize your potential you will need to be more than a developer.&lt;/p&gt;
+
+&lt;p&gt;##More Diverse Skills, Fewer Languages&lt;/p&gt;
+
+&lt;p&gt;The customer doesn’t care what language or platform your software is built on, they care if it solves a problem or otherwise delivers value. There’s certainly a lot of value in learning other languages and platforms, and I encourage everyone to do so, but make sure you spend time learning to communicate, market, and grow a product. It is time well-spent and will pay dividends later on in your career.&lt;/p&gt;
+
+&lt;p&gt;In addition to more general skills beyond develop, don’t focus purely on hard skills. Practice and read about soft skills like communication, working with teams, influence, and all of the things that are required to get ahead in the world but that aren’t taught in engineering schools.&lt;/p&gt;
+
+&lt;p&gt;It’s important to be an awesome developer, but I would argue that an average developer with more product skills and more soft skills actually has a better chance of success in the longterm.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>The Appearance of Effortlessness is not for a Lack of Effort</title>
+    <link href="https://bwe.st/opinion/2012/07/16/the-appearance-of-effortlessness-is-not-for-a-lack-of-effort.html"/>
+    <updated>2012-07-16T00:00:00+00:00</updated>
+    <id>https://bwe.st/opinion/2012/07/16/the-appearance-of-effortlessness-is-not-for-a-lack-of-effort</id>
+    <content type="html">&lt;p&gt;In early 2002, I started taking guitar lessons from &lt;a href=&quot;http://en.wikipedia.org/wiki/Chris_Broderick&quot;&gt;Chris Broderick&lt;/a&gt;. To say that he’s a good guitar player would be a massive understatement. Guitar, like many skills, has a steep learning curve. In my opinion, it takes 3 years of consistent practice just to be a bad guitar player. I had started playing guitar a couple years before, so I wasn’t any good. Like most things with a steep learning curve, I decided it was best to have somebody to learn from.&lt;/p&gt;
+
+&lt;p&gt;I arrived for my first lesson with Chris extremely nervous and unsure of myself. As we got started, I couldn’t seem to warm up and play fluidly. I was sitting in front of a certified bad-ass, someone whom I could never hope to impress even on my best day, and my fingers were locking up and I was botching simple riffs that I had played thousands of times. Chris demonstrated a few things on his guitar that melted my brain, things that I could never conceive of being able to perform, and he did it with the appearance of effortlessness. I felt like the least-skilled guitar player ever, and I was convinced that I was the worst student Chris had ever had. I left that lesson extremely humbled and wondering if I should take voice lessons instead.&lt;/p&gt;
+
+&lt;h2 id=&quot;cant-see-the-trees-for-the-forest&quot;&gt;Can’t See the Trees for the Forest&lt;/h2&gt;
+
+&lt;p&gt;I was discouraged. I was comparing myself to a master (though, humble as he is, Chris would probably point to others and claim that they are the masters, not he). He was synthesizing years of relentless practice and learning into a few seconds of ridiculous speed and precision when he showed me some of the stuff we could work towards. In those few seconds, I didn’t get to see the ten hour days spent practicing modes, scales, and atonal finger independence exercises. I couldn’t see the 4 years of music school. I had no sense of him struggling with something. I was confusing years of diligent effort for natural talent, and it was only once I got to know Chris better that I learned how he got to where he is. I was looking at a picture of the forest without being able to count the trees that formed it. I was assuming that the forest had simply always been there.&lt;/p&gt;
+
+&lt;p&gt;It took me a while to realize that I wasn’t doing myself any favors by comparing myself to an expert, and that my discouragement was entirely of my own creation. I had sought out this particular teacher out because of his ability, but at that point I didn’t realize that it wasn’t his ability that was important, it was everything he had gone through while developing it; that was what I wanted to learn, and that was hopefully what he was going to share with me. After a few more lessons, it was clear to me that the only thing that mattered to Chris was that I was improving from lesson to lesson. Why shouldn’t that be the only thing that mattered to me as well?&lt;/p&gt;
+
+&lt;h2 id=&quot;learn-from-the-failure-of-others&quot;&gt;Learn From the Failure of Others&lt;/h2&gt;
+
+&lt;p&gt;People often comment that professional athletes, musicians, and artists make difficult tasks look easy. When we watch them in action, it’s easy to forget we are seeing the results of countless failures and iterations because the current moment consumes us. We are awed by their abilities, but also by their dedication to their chosen field, even if we don’t realize it at the time. Talent always helps, but nobody becomes an expert without failure or hardship. Learning a complex skill, whether it’s playing guitar or learning how to code, is at its core just an attempt to optimize failure. You want to fail quickly and in such a way that you have good feedback for what to try on your next iteration. The assumption here is that there will always be failures. In my experience, that’s a very safe assumption. Great teachers are invaluable because they have failed over and over, and know how to distill those failures into lessons that optimize the value of the effort from their students.&lt;/p&gt;
+
+&lt;p&gt;Every developer I know can tell you a story of how they wiped out a production database, crashed a vital server right after a product launch, or spent hours debugging code when it turns out there was simply a typo somewhere. Those are not good days, and they will make you feel like an idiot. But every single developer has dealt with them, and everyone that wants to be a developer will deal with them (hopefully under supervision in a controlled environment because crashed production systems are never good). Behind every developer that can crank out awesome code, there are countless hours of compile errors, stupid bugs, and things done the wrong way. In front of every developer are also things she doesn’t know how to do, languages she wants to learn, skills she’s probably not so good at it, and new things she will do the wrong way. That’s just part of being a developer.&lt;/p&gt;
+
+&lt;h2 id=&quot;boiling-it-down&quot;&gt;Boiling it Down&lt;/h2&gt;
+
+&lt;p&gt;Don’t be afraid to fail. Compare yourself only to what you’ve done and not to the accomplishments of others. Lean on your mentors not because of what they can do, but because of where they’ve been and the failures they’ve counted. Don’t mistake the appearance of effortlessness for a lack of effort.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Have Code, Will Travel: A Year as a Developer Evangelist</title>
+    <link href="https://bwe.st/evangelism/2012/07/08/have-code-will-travel-a-year-as-a-developer-evangelist.html"/>
+    <updated>2012-07-08T00:00:00+00:00</updated>
+    <id>https://bwe.st/evangelism/2012/07/08/have-code-will-travel-a-year-as-a-developer-evangelist</id>
+    <content type="html">&lt;h2 id=&quot;where-i-was-and-how-i-got-here&quot;&gt;Where I Was and How I Got Here&lt;/h2&gt;
+
+&lt;p&gt;A year ago, I was doing freelance work and looking for a job. The company I worked for previously took a turn for the worse when the president and driving force behind the company was fired without warning, and that pretty much poisoned the well of culture. I had been living off of savings and small contracts for about 5 months, and with the bitter taste of an unfulfilling job lingering, I was taking my time trying to find an opportunity where I could use the technologies I wanted to use rather than the ones on my resume. I wanted to work with a company where culture and work/life balance were considered key ingredients. It’s a tough mix to find, and I was getting discouraged to the point that I was considering switching fields and paying my bills with contract work in the meantime.&lt;/p&gt;
+
+&lt;p&gt;My good friend Dan Lynn was going through the TechStars program with &lt;a href=&quot;http://www.fullcontact.com&quot;&gt;FullContact&lt;/a&gt;, and he sent me a link to a Developer Evangelist job posting for SendGrid. I had never heard of developer evangelist as a job title, but after reading the job description it sounded like something worth checking out. I had been a full-time developer since college and I was used to long hours writing code, but I had also spent a bit of time traveling; several months in South Africa, a month in Hawaii, and a few weeks in Toronto. I was realizing how awesome it is to be paid to travel and experience things I wouldn’t be able to otherwise. Combining that with a lifelong passion for technology seemed like a win. The more I heard about the SendGrid culture and the more I thought about the job description, the more I decided it was the job for me, so I applied. After a few rounds of interviews and several weeks of anxious waiting, I got an offer letter, and had my first day on the job exactly a year ago.&lt;/p&gt;
+
+&lt;h2 id=&quot;what-its-like&quot;&gt;What It’s Like&lt;/h2&gt;
+
+&lt;p&gt;In the past year, I’ve travelled to &lt;a href=&quot;https://docs.google.com/spreadsheet/ccc?key=0AtOFhTsBmX_AdDlVM2hRTVhuZ0ZTN2phbFdiU2lIS2c#gid=0&quot;&gt;22 events in 18 cities&lt;/a&gt;, not counting any events local to Colorado. I’ve been to tons of places that I had never been before, and the places I’m attending later this year seem handpicked from my list of places I’ve always wanted to visit. I’ve attended amazing events on a regular basis, and I feel as though I’m working my way through a curriculum designed to produce startup founders and entrepreneurs. As &lt;a href=&quot;http://twitter.com/timfalls&quot;&gt;Tim Falls&lt;/a&gt; told me during my first interview, being a developer evangelist is a runway to whatever comes next, and it’s absolutely true. If you want to build a network of amazing developers, designers, and business people every day, then become a developer evangelist. If you want to hear first-hand stories of failure and success from amazing people, then become a developer evangelist. If you want to see new technologies being used in the field and talk to the people that are using them, then become a developer evangelist. If you’re afraid of flying, don’t become a developer evangelist.&lt;/p&gt;
+
+&lt;p&gt;I’ve often heard that the ideal role for a technology generalist is startup founder. I would say that another option is developer evangelist. Being an evangelist requires roughly the same set of skills that make for a good entrepreneur; externally, you need a good technological foundation to build on, good communication and social skills, the ability to market a product, and you need to be able to convert customers into people that will be advocates for your service and credibility. Internally, you need to be able to work with pretty much every department in the company. Tech support might need your help if a client is having trouble with code. Sales might need help if a potential customer has technical questions. Operations might need help reproducing a problem. Product management needs to hear the feedback that is coming from developers and clients. Marketing might be producing technical content that needs to be proofread and verified. Documentation may be incorrect, incomplete, or in need of an update. A good developer evangelist needs to be qualified and willing to help out in all of these areas. A good evangelist is equal parts &lt;a href=&quot;http://learntoduck.com/micah/hackers-hustlers/&quot;&gt;hacker and hustler&lt;/a&gt; and able to switch between those roles with ease. When you’re not on the road, your day-to-day duties can vary drastically.&lt;/p&gt;
+
+&lt;p&gt;Being on the road and working weekends for months in a row is a grind, and it can wear a person down. It can become hard to schedule time with family and friends. You’ll find yourself awake in your hotel bed at two in the morning wishing that you were back home. A scheduling conflict will come up and you’ll have to head to the airport without much warning. Your flight will be delayed or cancelled and you’ll spend a whole Saturday hanging out in an airport lounge, but hey, at least they have beer. That said, I find myself thinking “I can’t believe I’m being paid to attend this event” far more often than I think “I’m feeling burnt out,” and a big part of that is the amazing team that I work with and the fantastic company that we represent. If you’re looking to become an evangelist (or looking for any job, really), find a company whose culture will build you up rather than break you down.&lt;/p&gt;
+
+&lt;h2 id=&quot;where-im-going&quot;&gt;Where I’m Going&lt;/h2&gt;
+
+&lt;p&gt;In a literal sense, the next chapter for me involves a lot more international travel as we continue to take SendGrid around the world. I’m not really sure what the next step will be. I could easily see myself doing the evangelist thing for a couple more years: it’s still exciting, I’m still having an awesome time traveling and meeting new people, and I’m still learning new skills and sharpening existing ones.&lt;/p&gt;
+
+&lt;p&gt;Beyond that, I want to be a founder. My dad has given me a lot of inspiration and advice during my life; I’ve watched him bootstrap a geotechnical engineering firm from a couple pieces of equipment in our garage to a successful business with a whole fleet of trucks and a big laboratory. Some of his advice that will always stick with me is this: “If you’re not the lead dog, the view never changes.” I love that advice because it’s true, but it also makes a point with a touch of humor, as I’ve come to expect from my dad. The advice itself is probably a bit of an oversimplification – I’m enjoying my role, I’m learning a lot on the way, and lots of good things come from being a part of a team and not necessarily being in the lead. It takes a lot of talent and skill to be the lead dog, and the last time I tried I learned I had quite bit of learning left. But I still have the desire. In the meantime, I’m extremely thankful that I’ve got a great job that is also helping me learn how to be a lead dog. Here’s to another year!&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>iodoctor: A GUI for Managing I/O Docs Configuration Files</title>
+    <link href="https://bwe.st/api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files.html"/>
+    <updated>2012-07-03T00:00:00+00:00</updated>
+    <id>https://bwe.st/api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files</id>
+    <content type="html">&lt;h2 id=&quot;the-important-stuff&quot;&gt;The Important Stuff&lt;/h2&gt;
+
+&lt;p&gt;A few months ago I released &lt;a href=&quot;http://iodoctor.net&quot;&gt;iodoctor&lt;/a&gt;, a GUI for creating and editing &lt;a href=&quot;https://github.com/mashery/iodocs&quot;&gt;I/O Docs&lt;/a&gt; configuration files. You can use it as a hosted service, or you can &lt;a href=&quot;https://github.com/brandonmwest/iodoctor&quot;&gt;snag the code&lt;/a&gt; and use/modify it how you see fit. There might be a few bugs still, so check out the issues page on github before you go too deep.&lt;/p&gt;
+
+&lt;h2 id=&quot;the-backstory&quot;&gt;The Backstory&lt;/h2&gt;
+
+&lt;p&gt;Last October, I was hanging out with &lt;a href=&quot;http://ajot.me&quot;&gt;Amit&lt;/a&gt;, an awesome evangelist from &lt;a href=&quot;http://www.mashery.com&quot;&gt;Mashery&lt;/a&gt;, at a hackday for &lt;a href=&quot;http://www.thecombine.org&quot;&gt;The Combine&lt;/a&gt;. We were kicking around a few ideas for hacks, and I expressed my desire to have a GUI for creating and editing. I had implemented a handful of endpoints in &lt;a href=&quot;http://docs.sendgrid.com/apiworkshop&quot;&gt;I/O Docs for SendGrid&lt;/a&gt;, and by the time I was done, I had written a few thousand lines of JSON by hand. Needless to say, that doesn’t scale.&lt;/p&gt;
+
+&lt;p&gt;In February, where I attended &lt;a href=&quot;http://apihackday.com&quot;&gt;API Hackday&lt;/a&gt; in New York, hosted at Mashery’s office. I had spent a little time figuring out how I could take structured HTML form data and translate it into hierarchical JSON (solution: use &lt;a href=&quot;https://github.com/maxatwork/form2js/&quot;&gt;form2js&lt;/a&gt;), I had managed to successfully parse an I/O Docs config.json and turn it into forms. I spent most of my time at the hackathon working on the output side of things, turning the forms back into JSON that could be used with I/O Docs and wiring it up with some javascript so the UI didn’t suck.&lt;/p&gt;
+
+&lt;h2 id=&quot;plans&quot;&gt;Plans&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;
+    &lt;p&gt;The JavaScript is pretty much a bunch of spaghetti that is tightly coupled to the DOM. Not ideal, but hey, it works. I want to refactor and use a JS MVC framework to fix things.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;Perhaps support exporting to different schemas, such as the &lt;a href=&quot;https://developers.google.com/discovery/v1/using&quot;&gt;Google API Discovery&lt;/a&gt; schema.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;Interactive docs are good, but static documentation with additional information is also valuable, for a lot of reasons.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;The UI could use a bit of tweaking to make it more efficient to build out the API definition. Things like copying a method, defaulting data type to string, etc. I don’t think these changes are worth doing until the JavaScript has been refactored.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Building a RESTish API, Part One</title>
+    <link href="https://bwe.st/api/2012/06/30/building-a-restish-api-part-one.html"/>
+    <updated>2012-06-30T00:00:00+00:00</updated>
+    <id>https://bwe.st/api/2012/06/30/building-a-restish-api-part-one</id>
+    <content type="html">&lt;p&gt;About a month ago, I had a great discussion for the &lt;a href=&quot;/api/2012/06/27/voices-of-the-elephpant-podcast.html&quot;&gt;Voices of the Elephpant podcast&lt;/a&gt; with a &lt;a href=&quot;http://twitter.com/#!/brandonmwest/elephpant-podcast/members&quot;&gt;group of developers&lt;/a&gt; that know a TON about APIs. Being the only person in the group that had never created or worked on an open API made me pause and wonder why I had never given it a shot, so I’ve decided to give it a shot. I’ve spent a lot of years as a consumer of APIs, but as a developer I wanted to take a peek under the hood and understand more about what was going on from the provider’s perspective. I’ll be using this blog in an attempt to organize my thoughts, share my approach, and document what I learn.&lt;/p&gt;
+
+&lt;h2 id=&quot;starting-criteria&quot;&gt;Starting Criteria&lt;/h2&gt;
+
+&lt;h3 id=&quot;separation-of-concerns&quot;&gt;Separation of Concerns&lt;/h3&gt;
+
+&lt;p&gt;It’s extremely tempting to build an API as a component of a specific product that will consume it, but I wanted to make sure that this new API was a discrete entity, for several reasons. First, I wanted to experience the API the same way that developers implementing it will experience it, which is independently and decoupled. Second, this approach will force me to create a robust wrapper that will let me interact with the resource model, and which I can then provide to early adopters. As a hypothesis, I also think this development path will protect me from scope creep in the product itself. If I have to build a new API endpoint or method in order to do something new, I believe I will be much more honest in weighing the benefits of that particular feature, which I hope will make me focus on shipping code.&lt;/p&gt;
+
+&lt;h3 id=&quot;oauth&quot;&gt;OAuth&lt;/h3&gt;
+
+&lt;p&gt;I’ve always appreciated how easy and how standard it is to setup OAuth as a consumer, and I wanted developers using my API to have the same familiar implementation. I also wanted to support three-legged authentication, wherein a user can grant a third party consumer access to her resources. For an example, consider an application that will follow certain twitter users on your behalf. Before that can happen, you need to tell twitter that it’s okay for that application to manipulate your followers. From what I have seen at hackathons, allowing this sort of authentication can greatly increase the number of apps built on your platform by allowing for easier mashups.&lt;/p&gt;
+
+&lt;h2 id=&quot;things-i-didnt-care-about&quot;&gt;Things I Didn’t Care About&lt;/h2&gt;
+
+&lt;h3 id=&quot;scale&quot;&gt;Scale&lt;/h3&gt;
+
+&lt;p&gt;I found a lot of information about how to optimize a stack for serving an API at scale, and it’s nice to know that there are lots of options. I will be absolutely thrilled if I have to solve problems of scale at some point, but that point is not now.&lt;/p&gt;
+
+&lt;h3 id=&quot;pure-rest&quot;&gt;Pure REST&lt;/h3&gt;
+
+&lt;p&gt;Being strictly RESTful is a noble goal, but right now my goal is to ship code. I am going to try and keep an open mind, and if during the course of development from the product side I believe it might be easier to have links for manipulating resource state as part of the API payloads, I’ll give it a shot.&lt;/p&gt;
+
+&lt;h2 id=&quot;things-ive-learned-so-far&quot;&gt;Things I’ve Learned So Far&lt;/h2&gt;
+
+&lt;h3 id=&quot;oauth-is-tricky&quot;&gt;OAuth is Tricky&lt;/h3&gt;
+
+&lt;p&gt;OAuth is not easy to fit in your head. It’s pretty complex thing, and it takes a while to understand it. I’m still a bit fuzzy on some parts, and that’s after implementing an OAuth2 provider. Give yourself plenty of time to consider OAuth. Authentication is a crucial part of an API, so be sure to make a choice with which you’ll be happy.&lt;/p&gt;
+
+&lt;h3 id=&quot;build-your-docs-in-parallel&quot;&gt;Build Your Docs in Parallel&lt;/h3&gt;
+
+&lt;p&gt;As you build out your API methods, you should be documenting them. You’ll be able to ensure consistency, and if you use an interactive documentation platform, you’ll get a couple added benefits: you’ll get to test your API response as you go, and you’ll have a JSON description of your entire API, which can be quite handy for scripting things such as static documentation. I’m using &lt;a href=&quot;http://iodoctor.net&quot;&gt;iodoctor&lt;/a&gt; as a GUI for building &lt;a href=&quot;http://github.com/mashery/iodocs&quot;&gt;I/O Docs&lt;/a&gt;, which I am then running locally (and will deploy to Heroku at some point). It’s far less tedious and far more beneficial to write the documentation as you go.&lt;/p&gt;
+
+&lt;h3 id=&quot;write-integration-tests&quot;&gt;Write Integration Tests&lt;/h3&gt;
+
+&lt;p&gt;Integration tests will eventually help you monitor your endpoints and give you way to test response times, etc, but at the beginning they are also a great way to enforce consistency and make sure that a change to a model doesn’t inadvertently change a returned value or some such problem. Unit test your models and controllers, and unit test your client wrapper library, but integration is really the only way to test an HTTP API.&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;p&gt;That’s all I’ve got for now, but stay tuned for part two.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Voices of the Elephpant Podcast</title>
+    <link href="https://bwe.st/api/2012/06/27/voices-of-the-elephpant-podcast.html"/>
+    <updated>2012-06-27T00:00:00+00:00</updated>
+    <id>https://bwe.st/api/2012/06/27/voices-of-the-elephpant-podcast</id>
+    <content type="html">&lt;p&gt;Last month I attended &lt;a href=&quot;http://voicesoftheelephpant.com/2012/06/26/its-the-booze-talking-episode-03-apis/&quot; title=&quot;php|tek&quot;&gt;php|tek&lt;/a&gt; in Chicago, 
+and was lucky enough to participate in a liquor-fueled, API-focused discussion with a bunch of super smart people, which was recorded
+for the &lt;a href=&quot;http://http://voicesoftheelephpant.com/&quot;&gt;Voices of the Elephpant&lt;/a&gt; podcast. That discussion is now available - &lt;a href=&quot;http://voicesoftheelephpant.com/2012/06/26/its-the-booze-talking-episode-03-apis/&quot;&gt;check it out!&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  
+</feed>

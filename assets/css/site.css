@@ -1,0 +1,43 @@
+:root {
+  --ground: #fbfcfc; --ink: #14212b; --soft: #55656f; --rule: #d5dde1; --link: #0a5c8a; --mark: #e3eef4;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ground: #111a21; --ink: #e6ecef; --soft: #9fb0ba; --rule: #2c3a44; --link: #7cc4ee; --mark: #1c2a34; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; padding: 0 1.25rem; max-width: 42rem;
+  background: var(--ground); color: var(--ink);
+  font: 1.125rem/1.6 "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+a { color: var(--link); text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.site-header {
+  display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; align-items: baseline; justify-content: space-between;
+  padding: 1.75rem 0 1rem; border-bottom: 1px solid var(--rule);
+}
+.site-header a { text-decoration: none; }
+.site-header a:hover { text-decoration: underline; }
+.name { font-weight: 700; color: var(--ink); }
+nav { display: flex; gap: 1.25rem; }
+main { padding: 2.5rem 0 3rem; overflow-wrap: break-word; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 2.125rem; margin: 0 0 1rem; }
+h2 { font-size: 1.375rem; margin: 2.75rem 0 .75rem; }
+h3 { font-size: 1.125rem; margin: 1.75rem 0 .25rem; }
+.intro { font-size: 1.375rem; line-height: 1.45; margin: 0 0 1rem; }
+.meta { color: var(--soft); margin: -.5rem 0 1.5rem; }
+.old { background: var(--mark); padding: .75rem 1rem; border-radius: 4px; }
+.posts { list-style: none; padding: 0; margin: 0; }
+.posts li { display: flex; gap: 1.25rem; padding: .5rem 0; border-top: 1px solid var(--rule); }
+.posts time { flex: 0 0 7.5rem; white-space: nowrap; color: var(--soft); font-variant-numeric: tabular-nums; }
+blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--soft); }
+img, iframe, video { max-width: 100%; }
+img { height: auto; }
+code { font-size: .9em; background: var(--mark); padding: .1em .3em; border-radius: 3px; }
+pre { background: var(--mark); padding: 1rem; border-radius: 4px; overflow-x: auto; line-height: 1.45; }
+pre code { padding: 0; background: none; }
+table { display: block; overflow-x: auto; border-collapse: collapse; }
+th, td { text-align: left; padding: .4rem 1rem .4rem 0; border-bottom: 1px solid var(--rule); }
+.site-footer { display: flex; gap: 1.25rem; padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--rule); }
+@media (max-width: 30rem) { .posts li { flex-direction: column; gap: 0; } .posts time { flex: none; } h1 { font-size: 1.75rem; } }

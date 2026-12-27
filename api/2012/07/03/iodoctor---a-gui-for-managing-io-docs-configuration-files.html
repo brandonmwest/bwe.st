@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>iodoctor: A GUI for Managing I/O Docs Configuration Files | Brandon West</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="iodoctor: A GUI for Managing I/O Docs Configuration Files" />
+<meta name="author" content="Brandon West" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="The Important Stuff" />
+<meta name="twitter:description" property="og:description" content="The Important Stuff" />
+<link rel="canonical" href="https://bwe.st/api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files.html" />
+<meta property="og:url" content="https://bwe.st/api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files.html" />
+<meta property="og:site_name" content="Brandon West" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2012-07-03T00:00:00+00:00" />
+<meta property="article:modified_time" content="2012-07-03T00:00:00+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="iodoctor: A GUI for Managing I/O Docs Configuration Files" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Brandon West"},"dateModified":"2012-07-03T00:00:00+00:00","datePublished":"2012-07-03T00:00:00+00:00","description":"The Important Stuff","headline":"iodoctor: A GUI for Managing I/O Docs Configuration Files","mainEntityOfPage":{"@type":"WebPage","@id":"https://bwe.st/api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files.html"},"url":"https://bwe.st/api/2012/07/03/iodoctor---a-gui-for-managing-io-docs-configuration-files.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link rel="alternate" type="application/atom+xml" title="Brandon West" href="/atom.xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="name" href="/">Brandon West</a>
+    <nav>
+      <a href="/archive.html">Archive</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main>
+
+<article>
+  <h1>iodoctor: A GUI for Managing I/O Docs Configuration Files</h1>
+  <p class="meta"><time datetime="2012-07-03T00:00:00+00:00">July 3, 2012</time></p>
+  <p class="old">From the archive. I wrote this in 2012 and have left it as it was, so some links may be broken.</p>
+  <h2 id="the-important-stuff">The Important Stuff</h2>
+
+<p>A few months ago I released <a href="http://iodoctor.net">iodoctor</a>, a GUI for creating and editing <a href="https://github.com/mashery/iodocs">I/O Docs</a> configuration files. You can use it as a hosted service, or you can <a href="https://github.com/brandonmwest/iodoctor">snag the code</a> and use/modify it how you see fit. There might be a few bugs still, so check out the issues page on github before you go too deep.</p>
+
+<h2 id="the-backstory">The Backstory</h2>
+
+<p>Last October, I was hanging out with <a href="http://ajot.me">Amit</a>, an awesome evangelist from <a href="http://www.mashery.com">Mashery</a>, at a hackday for <a href="http://www.thecombine.org">The Combine</a>. We were kicking around a few ideas for hacks, and I expressed my desire to have a GUI for creating and editing. I had implemented a handful of endpoints in <a href="http://docs.sendgrid.com/apiworkshop">I/O Docs for SendGrid</a>, and by the time I was done, I had written a few thousand lines of JSON by hand. Needless to say, that doesn’t scale.</p>
+
+<p>In February, where I attended <a href="http://apihackday.com">API Hackday</a> in New York, hosted at Mashery’s office. I had spent a little time figuring out how I could take structured HTML form data and translate it into hierarchical JSON (solution: use <a href="https://github.com/maxatwork/form2js/">form2js</a>), I had managed to successfully parse an I/O Docs config.json and turn it into forms. I spent most of my time at the hackathon working on the output side of things, turning the forms back into JSON that could be used with I/O Docs and wiring it up with some javascript so the UI didn’t suck.</p>
+
+<h2 id="plans">Plans</h2>
+
+<ul>
+  <li>
+    <p>The JavaScript is pretty much a bunch of spaghetti that is tightly coupled to the DOM. Not ideal, but hey, it works. I want to refactor and use a JS MVC framework to fix things.</p>
+  </li>
+  <li>
+    <p>Perhaps support exporting to different schemas, such as the <a href="https://developers.google.com/discovery/v1/using">Google API Discovery</a> schema.</p>
+  </li>
+  <li>
+    <p>Interactive docs are good, but static documentation with additional information is also valuable, for a lot of reasons.</p>
+  </li>
+  <li>
+    <p>The UI could use a bit of tweaking to make it more efficient to build out the API definition. Things like copying a method, defaulting data type to string, etc. I don’t think these changes are worth doing until the JavaScript has been refactored.</p>
+  </li>
+</ul>
+
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <a href="https://github.com/brandonmwest">GitHub</a>
+    <a href="https://www.linkedin.com/in/bmwest/">LinkedIn</a>
+    <a href="/atom.xml">Feed</a>
+  </footer>
+</body>
+</html>
