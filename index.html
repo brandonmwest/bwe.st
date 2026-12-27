@@ -1,9 +1,7 @@
 ---
 layout: default
 ---
-<p class="intro">I'm Brandon West. I've spent 25 years building software and helping other developers build it, including at SendGrid, AWS and Datadog.</p>
-
-<h2>Writing</h2>
+<h1>Writing</h1>
 {% assign shown = 0 %}
 <ul class="posts">
 {% for post in site.posts %}{% assign year = post.date | date: "%Y" | plus: 0 %}{% if year >= site.archive_before %}{% assign shown = shown | plus: 1 %}
