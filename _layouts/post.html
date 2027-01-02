@@ -5,6 +5,6 @@ layout: default
 <article>
   <h1>{{ page.title }}</h1>
   <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
-  {% if year < site.archive_before %}<p class="old">From the archive. I wrote this in {{ year }} and have left it as it was, so some links may be broken.</p>{% endif %}
+  {% if year < site.archive_before %}<p class="old">From the archive. I wrote this in {{ year }}{% if page.first_published %} for my old site, {{ page.first_published }},{% endif %} and have left it as it was, so some links may be broken.{% if page.archive_note %} {{ page.archive_note }}{% endif %}</p>{% endif %}
   {{ content }}
 </article>
