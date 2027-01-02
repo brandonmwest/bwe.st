@@ -2,12 +2,18 @@
 title: Archive
 redirect_from: [/tags.html, /categories.html, /pages.html]
 ---
-<p>Posts from 2009 to 2015, followed by the ones I wrote for AWS and SendGrid.</p>
+<p>Posts from my own sites, 2009 to 2015, followed by the ones I wrote for Datadog, AWS and SendGrid.</p>
 <ul class="posts">
 {% for post in site.posts %}{% assign year = post.date | date: "%Y" | plus: 0 %}{% if year < site.archive_before %}
   <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
 {% endif %}{% endfor %}
 </ul>
+
+<h2>Datadog blog</h2>
+<p>Posts I wrote while at Datadog.</p>
+<ul class="posts">
+{% for post in site.data.elsewhere.datadog %}  <li><time datetime="{{ post.date }}">{{ post.date | date: "%b %-d, %Y" }}</time> <span><a href="{{ post.url }}">{{ post.title }}</a>{% if post.note %} ({{ post.note }}){% endif %}</span></li>
+{% endfor %}</ul>
 
 <h2>AWS News Blog</h2>
 <p>Launch posts I wrote while at AWS.</p>

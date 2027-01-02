@@ -1,3 +1,14 @@
+datadog:
+- title: "How we built a real-time, client-side noise suppression library without server dependencies"
+  url: https://www.datadoghq.com/blog/engineering/noise-suppression-library/
+  date: 2025-06-24
+  note: with Jason Thomas and Rosa Trieu
+- title: "Announcing the Datadog User Group Program"
+  url: https://www.datadoghq.com/blog/user-group-program/
+  date: 2025-05-13
+- title: "Introducing the Datadog Ambassadors program"
+  url: https://www.datadoghq.com/blog/ambassador-program/
+  date: 2023-08-03
 aws:
 - title: "Host Your Apps with AWS Amplify Console from the AWS Amplify CLI"
   url: https://aws.amazon.com/blogs/aws/host-your-apps-with-aws-amplify-console-from-the-aws-amplify-cli/
